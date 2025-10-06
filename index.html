@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سورة البقرة - آيات ٩٤-١٠٠ | Surah Al-Baqarah - Verses 94-100</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Lato:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.8;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            padding-top: 0;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .navigation {
+            text-align: center;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .nav-link {
+            background: linear-gradient(45deg, #8b4513, #a0522d);
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .nav-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .audio-player-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .audio-player-section h3 {
+            color: #8b4513;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .audio-player-section p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .audio-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 25px;
+            outline: none;
+            height: 54px;
+        }
+
+        audio::-webkit-media-controls-panel {
+            background: linear-gradient(45deg, #8b4513, #a0522d);
+        }
+
+        audio:focus {
+            outline: 2px solid #8b4513;
+            outline-offset: 2px;
+        }
+
+        .reciter-info {
+            font-family: 'Amiri', serif;
+            color: #8b4513;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        .verse-selector {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 15px;
+            width: 100%;
+        }
+
+        .verse-btn {
+            background: linear-gradient(45deg, #8b4513, #a0522d);
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            min-width: 80px;
+            touch-action: manipulation;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .verse-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+        }
+
+        .verse-btn.active {
+            background: linear-gradient(45deg, #a0522d, #8b4513);
+            box-shadow: 0 0 15px rgba(139, 69, 19, 0.5);
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .arabic-title {
+            font-family: 'Amiri', serif;
+            font-size: 2rem;
+            color: #8b4513;
+            margin-bottom: 10px;
+            direction: rtl;
+        }
+
+        .page-info {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .verses-container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            overflow-x: hidden;
+        }
+
+        .verse {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: linear-gradient(to right, #f8f9fa, #ffffff);
+            border-left: 5px solid #8b4513;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .verse:hover {
+            transform: translateX(5px);
+        }
+
+        .verse-number {
+            display: inline-block;
+            background: linear-gradient(45deg, #8b4513, #a0522d);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+
+        .arabic-text {
+            font-family: 'Amiri Quran', 'Amiri', serif;
+            font-size: 2rem;
+            line-height: 2.8;
+            text-align: right;
+            direction: rtl;
+            color: #1a472a;
+            margin: 20px 0;
+            padding: 25px;
+            background: #f8fdf9;
+            border-radius: 8px;
+            border: 2px solid #8b4513;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+            hyphens: none;
+        }
+
+        .english-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-top: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .reflection-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            overflow-x: hidden;
+        }
+
+        .reflection-section h2 {
+            color: #8b4513;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+
+        .reflection-point {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: linear-gradient(to right, #fff, #f8f9fa);
+            border-left: 4px solid #a0522d;
+            border-radius: 8px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .reflection-point h3 {
+            color: #8b4513;
+            margin-bottom: 15px;
+        }
+
+        .reflection-arabic {
+            font-family: 'Amiri', serif;
+            font-size: 1.3rem;
+            line-height: 2.2;
+            text-align: right;
+            direction: rtl;
+            color: #2c3e50;
+            padding: 15px;
+            background: #f8fdf9;
+            border-radius: 6px;
+            margin-bottom: 15px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+            hyphens: none;
+        }
+
+        .reflection-english {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #555;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            overflow-wrap: break-word;
+            word-wrap: break-word;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer-text {
+            color: #666;
+            font-style: italic;
+            margin: 10px 0;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+            }
+
+            .header {
+                padding: 20px 15px;
+                margin-bottom: 20px;
+            }
+
+            .arabic-title {
+                font-size: 1.5rem;
+            }
+
+            .header h1 {
+                font-size: 1.3rem;
+            }
+
+            .page-info {
+                font-size: 0.85rem;
+            }
+
+            .audio-player-section {
+                padding: 15px;
+                margin-bottom: 20px;
+            }
+
+            .audio-player-section h3 {
+                font-size: 1.1rem;
+            }
+
+            .audio-player-section p {
+                font-size: 0.85rem;
+            }
+
+            audio {
+                max-width: 100%;
+            }
+
+            .verse-selector {
+                gap: 6px;
+            }
+
+            .verse-btn {
+                padding: 10px 14px;
+                font-size: 0.85rem;
+                flex: 0 0 calc(33.333% - 6px);
+                text-align: center;
+            }
+
+            .reciter-info {
+                font-size: 1rem;
+            }
+
+            .verses-container {
+                padding: 20px 15px;
+                margin-bottom: 20px;
+            }
+
+            .verse {
+                padding: 15px;
+                margin-bottom: 25px;
+            }
+
+            .verse-number {
+                font-size: 0.85rem;
+                padding: 4px 12px;
+            }
+
+            .arabic-text {
+                font-size: 1.5rem;
+                line-height: 2.4;
+                padding: 15px;
+            }
+
+            .english-text {
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+
+            .reflection-section {
+                padding: 20px 15px;
+                margin-bottom: 20px;
+            }
+
+            .reflection-section h2 {
+                font-size: 1.4rem;
+            }
+
+            .reflection-point {
+                padding: 15px;
+                margin-bottom: 20px;
+            }
+
+            .reflection-point h3 {
+                font-size: 1rem;
+            }
+
+            .reflection-arabic {
+                font-size: 1.1rem;
+                line-height: 2;
+                padding: 12px;
+            }
+
+            .reflection-english {
+                font-size: 0.95rem;
+                padding: 12px;
+            }
+
+            .footer {
+                padding: 20px 15px;
+            }
+
+            .footer-text {
+                font-size: 0.9rem;
+            }
+
+            .nav-link {
+                padding: 8px 15px;
+                font-size: 0.85rem;
+                margin: 0 5px;
+            }
+
+            .navigation {
+                margin-bottom: 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .arabic-title {
+                font-size: 1.3rem;
+            }
+
+            .header h1 {
+                font-size: 1.1rem;
+            }
+
+            .verse-btn {
+                flex: 0 0 calc(50% - 6px);
+                padding: 12px 10px;
+                font-size: 0.8rem;
+            }
+
+            .arabic-text {
+                font-size: 1.3rem;
+                line-height: 2.2;
+                padding: 12px;
+            }
+
+            .english-text {
+                font-size: 0.9rem;
+            }
+
+            .reflection-arabic {
+                font-size: 1rem;
+                line-height: 1.9;
+            }
+
+            .reflection-english {
+                font-size: 0.9rem;
+            }
+
+            .nav-link {
+                display: block;
+                margin: 5px auto;
+                max-width: 200px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .navigation {
+                display: none;
+            }
+            .audio-player-section {
+                display: none;
+            }
+        }
+    </style>
+    <script>
+        let currentVerse = 94;
+        
+        function playVerse(verseNumber) {
+            currentVerse = verseNumber;
+            const audio = document.getElementById('quranAudio');
+            const source = document.getElementById('audioSource');
+            
+            // Format verse number to 3 digits (e.g., 094)
+            const formattedVerse = String(verseNumber).padStart(3, '0');
+            
+            // Update audio source
+            source.src = `https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/002${formattedVerse}.mp3`;
+            
+            // Load and play
+            audio.load();
+            audio.play();
+            
+            // Update button styles
+            document.querySelectorAll('.verse-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+        
+        // Auto-play next verse when current one ends
+        document.addEventListener('DOMContentLoaded', function() {
+            const audio = document.getElementById('quranAudio');
+            
+            audio.addEventListener('ended', function() {
+                if (currentVerse < 100) {
+                    const nextBtn = document.querySelector(`[onclick="playVerse(${currentVerse + 1})"]`);
+                    if (nextBtn) {
+                        nextBtn.click();
+                    }
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="navigation">
+            <a href="#" class="nav-link">← Previous Page</a>
+            <a href="#" class="nav-link">Next Page →</a>
+        </div>
+
+        <div class="header">
+            <div class="arabic-title">سورة البقرة</div>
+            <h1>Surah Al-Baqarah (The Cow)</h1>
+            <div class="page-info">Page 15 | Verses 94-100</div>
+        </div>
+
+        <div class="audio-player-section">
+            <h3>🎧 استماع للآيات | Listen to the Verses</h3>
+            <p>القارئ: عبد الباسط عبد الصمد | Reciter: Abdul Basit Abdus Samad</p>
+            
+            <div class="audio-controls">
+                <audio id="quranAudio" controls>
+                    <source id="audioSource" src="https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/002094.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                
+                <div class="verse-selector">
+                    <button class="verse-btn active" onclick="playVerse(94)">Verse 94</button>
+                    <button class="verse-btn" onclick="playVerse(95)">Verse 95</button>
+                    <button class="verse-btn" onclick="playVerse(96)">Verse 96</button>
+                    <button class="verse-btn" onclick="playVerse(97)">Verse 97</button>
+                    <button class="verse-btn" onclick="playVerse(98)">Verse 98</button>
+                    <button class="verse-btn" onclick="playVerse(99)">Verse 99</button>
+                    <button class="verse-btn" onclick="playVerse(100)">Verse 100</button>
+                </div>
+                
+                <div class="reciter-info">
+                    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                </div>
+            </div>
+        </div>
+
+        <div class="verses-container">
+            <div class="verse">
+                <span class="verse-number">Verse 94</span>
+                <div class="arabic-text">
+                    قُلْ إِن كَانَتْ لَكُمُ ٱلدَّارُ ٱلْءَاخِرَةُ عِندَ ٱللَّهِ خَالِصَةًۭ مِّن دُونِ ٱلنَّاسِ فَتَمَنَّوُا۟ ٱلْمَوْتَ إِن كُنتُمْ صَٰدِقِينَ
+                </div>
+                <div class="english-text">
+                    Say, [O Muhammad], "If the home of the Hereafter with Allah is for you alone and not the [other] people, then wish for death, if you should be truthful."
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 95</span>
+                <div class="arabic-text">
+                    وَلَن يَتَمَنَّوْهُ أَبَدًۢا بِمَا قَدَّمَتْ أَيْدِيهِمْ ۗ وَٱللَّهُ عَلِيمٌۢ بِٱلظَّٰلِمِينَ
+                </div>
+                <div class="english-text">
+                    But they will never wish for it, ever, because of what their hands have put forth. And Allah is Knowing of the wrongdoers.
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 96</span>
+                <div class="arabic-text">
+                    وَلَتَجِدَنَّهُمْ أَحْرَصَ ٱلنَّاسِ عَلَىٰ حَيَوٰةٍۢ وَمِنَ ٱلَّذِينَ أَشْرَكُوا۟ ۚ يَوَدُّ أَحَدُهُمْ لَوْ يُعَمَّرُ أَلْفَ سَنَةٍۢ وَمَا هُوَ بِمُزَحْزِحِهِۦ مِنَ ٱلْعَذَابِ أَن يُعَمَّرَ ۗ وَٱللَّهُ بَصِيرٌۢ بِمَا يَعْمَلُونَ
+                </div>
+                <div class="english-text">
+                    And you will surely find them the most greedy of people for life - [even] more than those who associate others with Allah. One of them wishes that he could be granted life a thousand years, but it would not remove him in the least from the [coming] punishment that he should be granted life. And Allah is Seeing of what they do.
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 97</span>
+                <div class="arabic-text">
+                    قُلْ مَن كَانَ عَدُوًّۭا لِّجِبْرِيلَ فَإِنَّهُۥ نَزَّلَهُۥ عَلَىٰ قَلْبِكَ بِإِذْنِ ٱللَّهِ مُصَدِّقًۭا لِّمَا بَيْنَ يَدَيْهِ وَهُدًۭى وَبُشْرَىٰ لِلْمُؤْمِنِينَ
+                </div>
+                <div class="english-text">
+                    Say, "Whoever is an enemy to Gabriel - it is [none but] he who has brought the Qur'an down upon your heart, [O Muhammad], by permission of Allah, confirming that which was before it and as guidance and good tidings for the believers."
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 98</span>
+                <div class="arabic-text">
+                    مَن كَانَ عَدُوًّۭا لِّلَّهِ وَمَلَٰٓئِكَتِهِۦ وَرُسُلِهِۦ وَجِبْرِيلَ وَمِيكَىٰلَ فَإِنَّ ٱللَّهَ عَدُوٌّۭ لِّلْكَٰفِرِينَ
+                </div>
+                <div class="english-text">
+                    Whoever is an enemy to Allah and His angels and His messengers and Gabriel and Michael - then indeed, Allah is an enemy to the disbelievers.
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 99</span>
+                <div class="arabic-text">
+                    وَلَقَدْ أَنزَلْنَآ إِلَيْكَ ءَايَٰتٍۭ بَيِّنَٰتٍۢ ۖ وَمَا يَكْفُرُ بِهَآ إِلَّا ٱلْفَٰسِقُونَ
+                </div>
+                <div class="english-text">
+                    And We have certainly revealed to you verses [which are] clear proofs, and no one would disbelieve in them except the defiantly disobedient.
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 100</span>
+                <div class="arabic-text">
+                    أَوَكُلَّمَا عَٰهَدُوا۟ عَهْدًۭا نَّبَذَهُۥ فَرِيقٌۭ مِّنْهُم ۚ بَلْ أَكْثَرُهُمْ لَا يُؤْمِنُونَ
+                </div>
+                <div class="english-text">
+                    Is it not [true] that every time they took a covenant a party of them threw it away? But, [in fact], most of them do not believe.
+                </div>
+            </div>
+        </div>
+
+        <div class="reflection-section">
+            <h2>💭 تأملات يومية | Daily Reflections</h2>
+            
+            <div class="reflection-point">
+                <h3>💀 تحدي الموت | The Death Challenge</h3>
+                <div class="reflection-arabic">
+                    قل لهم: إن كانت الدار الآخرة لكم خالصة من دون الناس فتمنّوا الموت إن كنتم صادقين! هذا تحدٍّ قرآني عظيم. من يدّعي أنه من أهل الجنة حصراً، فليتمنّ الموت للقاء ربه والدخول في نعيمه. لكنهم لن يتمنوه أبداً لأنهم يعلمون ما قدمت أيديهم من السوء. الصادق في إيمانه لا يخاف الموت.
+                </div>
+                <div class="reflection-english">
+                    Say to them: If the home of the Hereafter with Allah is for you alone, then wish for death if you are truthful! This is a great Quranic challenge. Whoever claims to be exclusively among the people of Paradise should wish for death to meet their Lord and enter His bliss. But they will never wish for it because they know what evil their hands have put forth. The one sincere in faith does not fear death.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>⏳ أشد الناس حرصاً على الحياة | Most Greedy for Life</h3>
+                <div class="reflection-arabic">
+                    ستجدهم أحرص الناس على حياة - حتى أكثر من المشركين! يود أحدهم لو يعمّر ألف سنة، لكن هذا لن ينجيه من العذاب. الحرص الشديد على الدنيا والخوف من الموت دليل على ضعف الإيمان. المؤمن الحق يحب لقاء الله ولا يتعلق بالدنيا تعلقاً مرضياً. الموت حق ولا بد منه، والعمر الطويل لا ينفع إن لم يكن مع إيمان وعمل صالح.
+                </div>
+                <div class="reflection-english">
+                    You will surely find them the most greedy of people for life - even more than the polytheists! One of them wishes he could live a thousand years, but this will not save him from punishment. Extreme attachment to worldly life and fear of death indicate weak faith. The true believer loves meeting Allah and does not cling to this world pathologically. Death is inevitable, and a long life is useless without faith and good deeds.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>👼 جبريل عليه السلام | Gabriel (Peace Be Upon Him)</h3>
+                <div class="reflection-arabic">
+                    من كان عدواً لجبريل فإنه نزّله على قلبك بإذن الله! جبريل هو الملك العظيم الموكّل بالوحي. القرآن نزل بواسطته على قلب النبي محمد صلى الله عليه وسلم. من يعادي جبريل يعادي الوحي نفسه. القرآن مصدّق لما بين يديه من الكتب السماوية، وهدى وبشرى للمؤمنين. العداء لملائكة الله عداء لله نفسه.
+                </div>
+                <div class="reflection-english">
+                    Whoever is an enemy to Gabriel - it is he who brought it down upon your heart by Allah's permission! Gabriel is the great angel entrusted with revelation. The Quran was revealed through him to the heart of Prophet Muhammad ﷺ. Whoever opposes Gabriel opposes the revelation itself. The Quran confirms what came before it from divine books, and is guidance and good news for believers. Enmity toward Allah's angels is enmity toward Allah Himself.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>⚔️ عداوة الله | Enmity with Allah</h3>
+                <div class="reflection-arabic">
+                    من كان عدواً لله وملائكته ورسله وجبريل وميكال فإن الله عدو للكافرين! هذا تحذير مرعب. من يعادي الله ورسله وملائكته يصبح الله عدوّاً له. ومن كان الله عدوّه فقد خسر كل شيء. لا أحد يستطيع أن ينتصر في معركة ضد الله. الإيمان بالملائكة والرسل جزء لا يتجزأ من الإيمان بالله. من أنكر واحداً منهم فقد كفر بالجميع.
+                </div>
+                <div class="reflection-english">
+                    Whoever is an enemy to Allah, His angels, His messengers, Gabriel and Michael - then indeed Allah is an enemy to the disbelievers! This is a terrifying warning. Whoever opposes Allah, His messengers and His angels makes Allah his enemy. And whoever has Allah as his enemy has lost everything. No one can win a battle against Allah. Belief in angels and messengers is an inseparable part of belief in Allah. Whoever denies one of them has disbelieved in all.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>📜 الآيات البينات | Clear Signs</h3>
+                <div class="reflection-arabic">
+                    أنزلنا إليك آيات بينات واضحات لا لبس فيها. وما يكفر بها إلا الفاسقون الخارجون عن طاعة الله. القرآن واضح في دلائله وبراهينه. من ينكره بعد وضوحه فهو فاسق متمرد على الحق. الآيات القرآنية ليست غامضة، بل هي بيّنة واضحة لمن أراد الهداية. الفسوق والعصيان يعميان القلب عن رؤية الحق الواضح.
+                </div>
+                <div class="reflection-english">
+                    We have revealed to you clear verses without any ambiguity. And none disbelieves in them except the defiantly disobedient who have departed from Allah's obedience. The Quran is clear in its proofs and evidence. Whoever denies it after its clarity is a rebellious transgressor against truth. Quranic verses are not obscure, but clear and evident for whoever seeks guidance. Transgression and disobedience blind the heart from seeing clear truth.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>📋 نقض العهود | Breaking Covenants</h3>
+                <div class="reflection-arabic">
+                    أوَ كلما عاهدوا عهداً نبذه فريق منهم؟ هذه صفة ذميمة - نقض العهود والمواثيق. من يعاهد ثم ينقض عهده لا أمان له ولا كرامة. أكثرهم لا يؤمنون حقيقة، لذلك لا يحترمون العهود. المؤمن الحق يفي بعهده مهما كلّفه ذلك. الوفاء بالعهد من صفات المؤمنين، ونقضه من صفات المنافقين. اللهم اجعلنا من الموفين بعهودنا!
+                </div>
+                <div class="reflection-english">
+                    Is it not that every time they took a covenant, a party of them threw it away? This is a reprehensible trait - breaking covenants and pledges. Whoever makes a covenant then breaks it has no trustworthiness or honor. Most of them do not truly believe, so they do not respect covenants. The true believer fulfills his covenant no matter the cost. Fulfilling covenants is a trait of believers, and breaking them is a trait of hypocrites. O Allah, make us among those who fulfill their covenants!
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-text">
+                "فَتَمَنَّوُا۟ ٱلْمَوْتَ إِن كُنتُمْ صَٰدِقِينَ"
+            </div>
+            <div class="footer-text">
+                "Then wish for death, if you should be truthful"
+            </div>
+            <div class="footer-text">
+                May this daily reflection bring us closer to Allah and increase our understanding of His words
+            </div>
+            <div class="footer-text">
+                🤲 آمين يا رب العالمين | Ameen Ya Rabb Al-Alameen 🤲
+            </div>
+        </div>
+    </div>
+</body>
+</html>
